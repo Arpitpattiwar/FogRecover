@@ -1,6 +1,5 @@
 # Software Requirements Specification — FogRecover
 **Version:** 1.0 / MVP baseline  
-**Audience:** Codex, team of three, reviewers  
 **Product:** FogRecover — From travel disruption to coordinated passenger recovery
 
 ## 1. Purpose and context
