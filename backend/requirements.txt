@@ -1,0 +1,5 @@
+boto3==1.42.66
+fastapi==0.115.0
+ortools==9.14.6206
+pydantic==2.11.7
+uvicorn==0.30.6

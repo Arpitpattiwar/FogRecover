@@ -1,0 +1,95 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: FogRecover simulated disruption alerts for demo operators
+
+Parameters:
+  AuditStreamArn:
+    Type: String
+    Description: Latest stream ARN of the existing FogRecover table, with new images enabled
+
+Resources:
+  AlertBus:
+    Type: AWS::Events::EventBus
+    Properties:
+      Name: !Sub '${AWS::StackName}-bus'
+
+  OperatorTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      DisplayName: FogRecover simulation alerts
+
+  TopicPolicy:
+    Type: AWS::SNS::TopicPolicy
+    Properties:
+      Topics: [!Ref OperatorTopic]
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: events.amazonaws.com
+            Action: sns:Publish
+            Resource: !Ref OperatorTopic
+
+  ReopenedBookings:
+    Type: AWS::Events::Rule
+    DependsOn: TopicPolicy
+    Properties:
+      EventBusName: !Ref AlertBus
+      EventPattern:
+        source: [fogrecover.simulation]
+        detail-type: [Bookings reopened]
+      Targets:
+        - Id: OperatorEmailTopic
+          Arn: !Ref OperatorTopic
+          InputTransformer:
+            InputPathsMap:
+              alertId: $.detail.alert_id
+              disruption: $.detail.disruption
+              services: $.detail.services
+              bookings: $.detail.reopened_bookings
+              revision: $.detail.revision
+            InputTemplate: '"[FogRecover simulation] <disruption> on <services> reopened <bookings> bookings (revision <revision>). Generate and approve a new recovery plan. Alert ID <alertId>."'
+
+  AlertPublisher:
+    Type: AWS::Serverless::Function
+    DependsOn: ReopenedBookings
+    Properties:
+      CodeUri: worker/
+      Handler: alerts.handler
+      Runtime: python3.12
+      MemorySize: 128
+      Timeout: 15
+      Environment:
+        Variables:
+          EVENT_BUS_NAME: !Ref AlertBus
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: events:PutEvents
+              Resource: !GetAtt AlertBus.Arn
+            - Effect: Allow
+              Action:
+                - dynamodb:DescribeStream
+                - dynamodb:GetRecords
+                - dynamodb:GetShardIterator
+              Resource: !Ref AuditStreamArn
+            - Effect: Allow
+              Action: dynamodb:ListStreams
+              Resource: '*'
+      Events:
+        AuditInsert:
+          Type: DynamoDB
+          Properties:
+            Stream: !Ref AuditStreamArn
+            StartingPosition: LATEST
+            BatchSize: 10
+            MaximumRetryAttempts: 3
+            FunctionResponseTypes: [ReportBatchItemFailures]
+            FilterCriteria:
+              Filters:
+                - Pattern: '{"dynamodb":{"Keys":{"SK":{"S":[{"prefix":"AUDIT#"}]}}}}'
+
+Outputs:
+  OperatorTopicArn:
+    Value: !Ref OperatorTopic

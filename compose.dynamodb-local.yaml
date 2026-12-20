@@ -1,0 +1,41 @@
+services:
+  backend:
+    environment:
+      REPOSITORY_MODE: dynamodb
+      DYNAMODB_LOCAL_ENDPOINT: http://dynamodb:8000
+    depends_on:
+      dynamodb-init:
+        condition: service_completed_successfully
+
+  dynamodb:
+    image: amazon/dynamodb-local:2.6.1
+    working_dir: /home/dynamodblocal
+    command: ["-jar", "DynamoDBLocal.jar", "-sharedDb", "-dbPath", "/home/dynamodblocal/data"]
+    depends_on:
+      dynamodb-volume-init:
+        condition: service_completed_successfully
+    volumes:
+      - dynamodb-data:/home/dynamodblocal/data
+
+  dynamodb-volume-init:
+    image: amazon/dynamodb-local:2.6.1
+    user: "0:0"
+    entrypoint: ["chown", "dynamodblocal:dynamodblocal", "/data"]
+    volumes:
+      - dynamodb-data:/data
+
+  dynamodb-init:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      REPOSITORY_MODE: dynamodb
+      AWS_REGION: ${AWS_REGION:-ap-south-1}
+      DYNAMODB_TABLE: ${DYNAMODB_TABLE:-FogRecover}
+      DYNAMODB_LOCAL_ENDPOINT: http://dynamodb:8000
+    entrypoint: ["python", "backend/scripts/init_dynamodb_local.py"]
+    depends_on:
+      - dynamodb
+
+volumes:
+  dynamodb-data:

@@ -1,0 +1,4558 @@
+{
+  "data_mode": "SIMULATION",
+  "timing_scope": "Solver and outcome construction only, excluding validation and HTTP",
+  "environment": {
+    "python": "3.12.7",
+    "ortools": "9.14.6206",
+    "system": "Windows",
+    "machine": "AMD64"
+  },
+  "cases": [
+    {
+      "preset": "counterexample",
+      "seed": 42,
+      "passenger_count": 2,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 2,
+        "allocated_count": 2,
+        "waitlisted_count": 0,
+        "allocation_rate": 1.0,
+        "total_delay_minutes": 80,
+        "mean_delay_minutes": 40.0,
+        "total_additional_fare_rupees": 100,
+        "total_assignment_cost": 90,
+        "waitlist_penalty": 101,
+        "penalized_objective_cost": 90,
+        "preference_matches": 0,
+        "preference_mismatches": 0,
+        "preference_any_count": 2,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.11570000788196921,
+        "eligible_edge_count": 3,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "A",
+            "recovery_seat_capacity": 1,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "B",
+            "recovery_seat_capacity": 1,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "ORIG1",
+            "recovery_seat_capacity": 0,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "ORIG2",
+            "recovery_seat_capacity": 0,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 2,
+        "allocated_count": 1,
+        "waitlisted_count": 1,
+        "allocation_rate": 0.5,
+        "total_delay_minutes": 30,
+        "mean_delay_minutes": 30.0,
+        "total_additional_fare_rupees": 0,
+        "total_assignment_cost": 30,
+        "waitlist_penalty": 101,
+        "penalized_objective_cost": 131,
+        "preference_matches": 0,
+        "preference_mismatches": 0,
+        "preference_any_count": 1,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.012700038496404886,
+        "eligible_edge_count": 3,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "A",
+            "recovery_seat_capacity": 1,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "B",
+            "recovery_seat_capacity": 1,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "ORIG1",
+            "recovery_seat_capacity": 0,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "ORIG2",
+            "recovery_seat_capacity": 0,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 7,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 44,
+        "waitlisted_count": 6,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 3365,
+        "mean_delay_minutes": 76.47727272727273,
+        "total_additional_fare_rupees": 3300,
+        "total_assignment_cost": 3695,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 59501,
+        "preference_matches": 21,
+        "preference_mismatches": 0,
+        "preference_any_count": 23,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 1.1131000355817378,
+        "eligible_edge_count": 138,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 43,
+        "waitlisted_count": 7,
+        "allocation_rate": 0.86,
+        "total_delay_minutes": 3255,
+        "mean_delay_minutes": 75.69767441860465,
+        "total_additional_fare_rupees": 3240,
+        "total_assignment_cost": 3729,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 68836,
+        "preference_matches": 17,
+        "preference_mismatches": 5,
+        "preference_any_count": 21,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.16250001499429345,
+        "eligible_edge_count": 138,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 7,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 89,
+        "waitlisted_count": 11,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 6790,
+        "mean_delay_minutes": 76.29213483146067,
+        "total_additional_fare_rupees": 6600,
+        "total_assignment_cost": 7450,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 212061,
+        "preference_matches": 39,
+        "preference_mismatches": 0,
+        "preference_any_count": 50,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.991599983535707,
+        "eligible_edge_count": 288,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 85,
+        "waitlisted_count": 15,
+        "allocation_rate": 0.85,
+        "total_delay_minutes": 6240,
+        "mean_delay_minutes": 73.41176470588235,
+        "total_additional_fare_rupees": 6360,
+        "total_assignment_cost": 7176,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 286191,
+        "preference_matches": 30,
+        "preference_mismatches": 10,
+        "preference_any_count": 45,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.3200999926775694,
+        "eligible_edge_count": 288,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 4,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 7,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 270,
+        "waitlisted_count": 30,
+        "allocation_rate": 0.9,
+        "total_delay_minutes": 20570,
+        "mean_delay_minutes": 76.18518518518519,
+        "total_additional_fare_rupees": 20000,
+        "total_assignment_cost": 22570,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1696600,
+        "preference_matches": 144,
+        "preference_mismatches": 0,
+        "preference_any_count": 126,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 2.944099949672818,
+        "eligible_edge_count": 888,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 30,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 254,
+        "waitlisted_count": 46,
+        "allocation_rate": 0.8466666666666667,
+        "total_delay_minutes": 18300,
+        "mean_delay_minutes": 72.04724409448819,
+        "total_additional_fare_rupees": 19040,
+        "total_assignment_cost": 21434,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2588280,
+        "preference_matches": 94,
+        "preference_mismatches": 41,
+        "preference_any_count": 119,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.9883000166155398,
+        "eligible_edge_count": 888,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 14,
+            "remaining_after_plan": 16,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 42,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 44,
+        "waitlisted_count": 6,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 3365,
+        "mean_delay_minutes": 76.47727272727273,
+        "total_additional_fare_rupees": 3300,
+        "total_assignment_cost": 3725,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 59531,
+        "preference_matches": 20,
+        "preference_mismatches": 1,
+        "preference_any_count": 23,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.5053000058978796,
+        "eligible_edge_count": 135,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 39,
+        "waitlisted_count": 11,
+        "allocation_rate": 0.78,
+        "total_delay_minutes": 2765,
+        "mean_delay_minutes": 70.8974358974359,
+        "total_additional_fare_rupees": 2780,
+        "total_assignment_cost": 3313,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 105624,
+        "preference_matches": 10,
+        "preference_mismatches": 9,
+        "preference_any_count": 20,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.14159997226670384,
+        "eligible_edge_count": 135,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 3,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 42,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 89,
+        "waitlisted_count": 11,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 6800,
+        "mean_delay_minutes": 76.40449438202248,
+        "total_additional_fare_rupees": 6600,
+        "total_assignment_cost": 7460,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 212071,
+        "preference_matches": 42,
+        "preference_mismatches": 0,
+        "preference_any_count": 47,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 1.131500001065433,
+        "eligible_edge_count": 281,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 82,
+        "waitlisted_count": 18,
+        "allocation_rate": 0.82,
+        "total_delay_minutes": 5880,
+        "mean_delay_minutes": 71.70731707317073,
+        "total_additional_fare_rupees": 5960,
+        "total_assignment_cost": 7076,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 341894,
+        "preference_matches": 20,
+        "preference_mismatches": 20,
+        "preference_any_count": 42,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.2901999978348613,
+        "eligible_edge_count": 281,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 5,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 18,
+            "remaining_after_plan": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 42,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 270,
+        "waitlisted_count": 30,
+        "allocation_rate": 0.9,
+        "total_delay_minutes": 20580,
+        "mean_delay_minutes": 76.22222222222223,
+        "total_additional_fare_rupees": 20000,
+        "total_assignment_cost": 22580,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1696610,
+        "preference_matches": 123,
+        "preference_mismatches": 0,
+        "preference_any_count": 147,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 2.8990000137127936,
+        "eligible_edge_count": 907,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 30,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 257,
+        "waitlisted_count": 43,
+        "allocation_rate": 0.8566666666666667,
+        "total_delay_minutes": 18720,
+        "mean_delay_minutes": 72.84046692607004,
+        "total_additional_fare_rupees": 19220,
+        "total_assignment_cost": 22142,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2421585,
+        "preference_matches": 82,
+        "preference_mismatches": 50,
+        "preference_any_count": 125,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.9181999485008419,
+        "eligible_edge_count": 907,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 17,
+            "remaining_after_plan": 13,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 99,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 44,
+        "waitlisted_count": 6,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 3365,
+        "mean_delay_minutes": 76.47727272727273,
+        "total_additional_fare_rupees": 3300,
+        "total_assignment_cost": 3695,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 59501,
+        "preference_matches": 15,
+        "preference_mismatches": 0,
+        "preference_any_count": 29,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.5093000363558531,
+        "eligible_edge_count": 158,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 44,
+        "waitlisted_count": 6,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 3395,
+        "mean_delay_minutes": 77.1590909090909,
+        "total_additional_fare_rupees": 3300,
+        "total_assignment_cost": 3845,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 59651,
+        "preference_matches": 12,
+        "preference_mismatches": 4,
+        "preference_any_count": 28,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.18370000179857016,
+        "eligible_edge_count": 158,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 13,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 13,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 25,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 16,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 99,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 89,
+        "waitlisted_count": 11,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 6800,
+        "mean_delay_minutes": 76.40449438202248,
+        "total_additional_fare_rupees": 6600,
+        "total_assignment_cost": 7460,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 212071,
+        "preference_matches": 40,
+        "preference_mismatches": 0,
+        "preference_any_count": 49,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.9547999943606555,
+        "eligible_edge_count": 300,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 84,
+        "waitlisted_count": 16,
+        "allocation_rate": 0.84,
+        "total_delay_minutes": 6210,
+        "mean_delay_minutes": 73.92857142857143,
+        "total_additional_fare_rupees": 6080,
+        "total_assignment_cost": 7298,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 304914,
+        "preference_matches": 23,
+        "preference_mismatches": 16,
+        "preference_any_count": 45,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.2832000027410686,
+        "eligible_edge_count": 300,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 7,
+            "remaining_after_plan": 3,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 18,
+            "remaining_after_plan": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "standard",
+      "seed": 99,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 270,
+        "waitlisted_count": 30,
+        "allocation_rate": 0.9,
+        "total_delay_minutes": 20590,
+        "mean_delay_minutes": 76.25925925925925,
+        "total_additional_fare_rupees": 20000,
+        "total_assignment_cost": 22590,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1696620,
+        "preference_matches": 128,
+        "preference_mismatches": 0,
+        "preference_any_count": 142,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 2.8512999997474253,
+        "eligible_edge_count": 903,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 30,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 257,
+        "waitlisted_count": 43,
+        "allocation_rate": 0.8566666666666667,
+        "total_delay_minutes": 18760,
+        "mean_delay_minutes": 72.99610894941634,
+        "total_additional_fare_rupees": 19220,
+        "total_assignment_cost": 22092,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2421535,
+        "preference_matches": 86,
+        "preference_mismatches": 47,
+        "preference_any_count": 124,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.8977999677881598,
+        "eligible_edge_count": 903,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "BS201",
+            "recovery_seat_capacity": 80,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 80,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "BS202",
+            "recovery_seat_capacity": 30,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 17,
+            "remaining_after_plan": 13,
+            "available": true
+          },
+          {
+            "service_id": "TR101",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR102",
+            "recovery_seat_capacity": 150,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "TR103",
+            "recovery_seat_capacity": 100,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 100,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "TR104",
+            "recovery_seat_capacity": 60,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 60,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 7,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 42,
+        "waitlisted_count": 8,
+        "allocation_rate": 0.84,
+        "total_delay_minutes": 3285,
+        "mean_delay_minutes": 78.21428571428571,
+        "total_additional_fare_rupees": 3090,
+        "total_assignment_cost": 3624,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 78032,
+        "preference_matches": 21,
+        "preference_mismatches": 1,
+        "preference_any_count": 20,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.6439000135287642,
+        "eligible_edge_count": 138,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 40,
+        "waitlisted_count": 10,
+        "allocation_rate": 0.8,
+        "total_delay_minutes": 3035,
+        "mean_delay_minutes": 75.875,
+        "total_additional_fare_rupees": 2970,
+        "total_assignment_cost": 3452,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 96462,
+        "preference_matches": 17,
+        "preference_mismatches": 4,
+        "preference_any_count": 19,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.19679998513311148,
+        "eligible_edge_count": 138,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 2,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 7,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 88,
+        "waitlisted_count": 12,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 6815,
+        "mean_delay_minutes": 77.44318181818181,
+        "total_additional_fare_rupees": 6280,
+        "total_assignment_cost": 7443,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 230655,
+        "preference_matches": 39,
+        "preference_mismatches": 0,
+        "preference_any_count": 49,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 1.0381999891251326,
+        "eligible_edge_count": 289,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 80,
+        "waitlisted_count": 20,
+        "allocation_rate": 0.8,
+        "total_delay_minutes": 5795,
+        "mean_delay_minutes": 72.4375,
+        "total_additional_fare_rupees": 5580,
+        "total_assignment_cost": 6653,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 378673,
+        "preference_matches": 29,
+        "preference_mismatches": 10,
+        "preference_any_count": 41,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.29499997617676854,
+        "eligible_edge_count": 289,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 2,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 3,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 2,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 7,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 267,
+        "waitlisted_count": 33,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 20350,
+        "mean_delay_minutes": 76.21722846441948,
+        "total_additional_fare_rupees": 19800,
+        "total_assignment_cost": 22330,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1863763,
+        "preference_matches": 135,
+        "preference_mismatches": 0,
+        "preference_any_count": 132,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 3.218800004106015,
+        "eligible_edge_count": 888,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 251,
+        "waitlisted_count": 49,
+        "allocation_rate": 0.8366666666666667,
+        "total_delay_minutes": 18100,
+        "mean_delay_minutes": 72.11155378486056,
+        "total_additional_fare_rupees": 18840,
+        "total_assignment_cost": 21124,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2755373,
+        "preference_matches": 95,
+        "preference_mismatches": 38,
+        "preference_any_count": 118,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.8977999677881598,
+        "eligible_edge_count": 888,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 6,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 6,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 4,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 42,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 42,
+        "waitlisted_count": 8,
+        "allocation_rate": 0.84,
+        "total_delay_minutes": 3295,
+        "mean_delay_minutes": 78.45238095238095,
+        "total_additional_fare_rupees": 3090,
+        "total_assignment_cost": 3664,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 78072,
+        "preference_matches": 19,
+        "preference_mismatches": 2,
+        "preference_any_count": 21,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.514000013936311,
+        "eligible_edge_count": 135,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 37,
+        "waitlisted_count": 13,
+        "allocation_rate": 0.74,
+        "total_delay_minutes": 2705,
+        "mean_delay_minutes": 73.10810810810811,
+        "total_additional_fare_rupees": 2570,
+        "total_assignment_cost": 3292,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 124205,
+        "preference_matches": 9,
+        "preference_mismatches": 11,
+        "preference_any_count": 17,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.18049997743219137,
+        "eligible_edge_count": 135,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 42,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 88,
+        "waitlisted_count": 12,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 6815,
+        "mean_delay_minutes": 77.44318181818181,
+        "total_additional_fare_rupees": 6280,
+        "total_assignment_cost": 7443,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 230655,
+        "preference_matches": 42,
+        "preference_mismatches": 0,
+        "preference_any_count": 46,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 1.0429000249132514,
+        "eligible_edge_count": 284,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 84,
+        "waitlisted_count": 16,
+        "allocation_rate": 0.84,
+        "total_delay_minutes": 6275,
+        "mean_delay_minutes": 74.70238095238095,
+        "total_additional_fare_rupees": 6040,
+        "total_assignment_cost": 7569,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 305185,
+        "preference_matches": 19,
+        "preference_mismatches": 23,
+        "preference_any_count": 42,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.28979999478906393,
+        "eligible_edge_count": 284,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 2,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 42,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 267,
+        "waitlisted_count": 33,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 20360,
+        "mean_delay_minutes": 76.25468164794007,
+        "total_additional_fare_rupees": 19800,
+        "total_assignment_cost": 22340,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1863773,
+        "preference_matches": 120,
+        "preference_mismatches": 0,
+        "preference_any_count": 147,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 3.2133999629877508,
+        "eligible_edge_count": 907,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 253,
+        "waitlisted_count": 47,
+        "allocation_rate": 0.8433333333333334,
+        "total_delay_minutes": 18490,
+        "mean_delay_minutes": 73.08300395256917,
+        "total_additional_fare_rupees": 18740,
+        "total_assignment_cost": 21744,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2644391,
+        "preference_matches": 78,
+        "preference_mismatches": 46,
+        "preference_any_count": 129,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.9777999948710203,
+        "eligible_edge_count": 907,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 7,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 5,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 18,
+            "remaining_after_plan": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 99,
+      "passenger_count": 50,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 50,
+        "allocated_count": 42,
+        "waitlisted_count": 8,
+        "allocation_rate": 0.84,
+        "total_delay_minutes": 3295,
+        "mean_delay_minutes": 78.45238095238095,
+        "total_additional_fare_rupees": 3090,
+        "total_assignment_cost": 3604,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 78012,
+        "preference_matches": 16,
+        "preference_mismatches": 0,
+        "preference_any_count": 26,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.6140000186860561,
+        "eligible_edge_count": 157,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 50,
+        "allocated_count": 41,
+        "waitlisted_count": 9,
+        "allocation_rate": 0.82,
+        "total_delay_minutes": 3165,
+        "mean_delay_minutes": 77.1951219512195,
+        "total_additional_fare_rupees": 3030,
+        "total_assignment_cost": 3708,
+        "waitlist_penalty": 9301,
+        "penalized_objective_cost": 87417,
+        "preference_matches": 7,
+        "preference_mismatches": 8,
+        "preference_any_count": 26,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.15849998453631997,
+        "eligible_edge_count": 157,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 2,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 2,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 5,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 3,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 99,
+      "passenger_count": 100,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 100,
+        "allocated_count": 88,
+        "waitlisted_count": 12,
+        "allocation_rate": 0.88,
+        "total_delay_minutes": 6835,
+        "mean_delay_minutes": 77.67045454545455,
+        "total_additional_fare_rupees": 6280,
+        "total_assignment_cost": 7463,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 230675,
+        "preference_matches": 40,
+        "preference_mismatches": 0,
+        "preference_any_count": 48,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 1.005199970677495,
+        "eligible_edge_count": 297,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 100,
+        "allocated_count": 83,
+        "waitlisted_count": 17,
+        "allocation_rate": 0.83,
+        "total_delay_minutes": 6180,
+        "mean_delay_minutes": 74.4578313253012,
+        "total_additional_fare_rupees": 5870,
+        "total_assignment_cost": 7187,
+        "waitlist_penalty": 18601,
+        "penalized_objective_cost": 323404,
+        "preference_matches": 27,
+        "preference_mismatches": 14,
+        "preference_any_count": 42,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.2826999989338219,
+        "eligible_edge_count": 297,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 3,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 8,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 8,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 1,
+            "remaining_after_plan": 3,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 16,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 5,
+            "remaining_after_plan": 1,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 9,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 9,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 4,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 17,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 11,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 11,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 6,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 6,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "preset": "fog_network",
+      "seed": 99,
+      "passenger_count": 300,
+      "cost_policy": {
+        "delay_weight": 1,
+        "fare_weight": 1,
+        "preference_penalty": 30
+      },
+      "optimized": {
+        "affected_count": 300,
+        "allocated_count": 267,
+        "waitlisted_count": 33,
+        "allocation_rate": 0.89,
+        "total_delay_minutes": 20370,
+        "mean_delay_minutes": 76.29213483146067,
+        "total_additional_fare_rupees": 19800,
+        "total_assignment_cost": 22350,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 1863783,
+        "preference_matches": 129,
+        "preference_mismatches": 0,
+        "preference_any_count": 138,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 3.137499967124313,
+        "eligible_edge_count": 903,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          }
+        ]
+      },
+      "greedy": {
+        "affected_count": 300,
+        "allocated_count": 256,
+        "waitlisted_count": 44,
+        "allocation_rate": 0.8533333333333334,
+        "total_delay_minutes": 18960,
+        "mean_delay_minutes": 74.0625,
+        "total_additional_fare_rupees": 18920,
+        "total_assignment_cost": 22502,
+        "waitlist_penalty": 55801,
+        "penalized_objective_cost": 2477746,
+        "preference_matches": 75,
+        "preference_mismatches": 55,
+        "preference_any_count": 126,
+        "capacity_violations": 0,
+        "hard_constraint_violations": 0,
+        "execution_ms": 0.9406000026501715,
+        "eligible_edge_count": 903,
+        "preserved_booking_count": 0,
+        "service_usage": [
+          {
+            "service_id": "AGR-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 10,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "AGR-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "AGR-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 4,
+            "remaining_after_plan": 6,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "CHD-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "CHD-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 20,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS201",
+            "recovery_seat_capacity": 26,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 26,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-BS202",
+            "recovery_seat_capacity": 10,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 7,
+            "remaining_after_plan": 3,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR101",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR102",
+            "recovery_seat_capacity": 50,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 0,
+            "remaining_after_plan": 0,
+            "available": false
+          },
+          {
+            "service_id": "JAI-TR103",
+            "recovery_seat_capacity": 33,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 33,
+            "remaining_after_plan": 0,
+            "available": true
+          },
+          {
+            "service_id": "JAI-TR104",
+            "recovery_seat_capacity": 20,
+            "prior_committed_count": 0,
+            "newly_assigned_count": 18,
+            "remaining_after_plan": 2,
+            "available": true
+          }
+        ]
+      }
+    }
+  ]
+}

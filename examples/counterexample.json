@@ -1,0 +1,23 @@
+{
+  "preset": "counterexample",
+  "seed": 42,
+  "simulation_now": "2026-12-18T09:00:00+05:30",
+  "delay_trigger_minutes": 60,
+  "cost_policy": {"delay_weight":1,"fare_weight":1,"preference_penalty":30},
+  "passengers": [
+    {"passenger_id":"P001","origin":"Delhi","destination":"Jaipur","original_service_id":"ORIG1","original_arrival_time":"2026-12-18T12:00:00+05:30","available_from":"2026-12-18T09:00:00+05:30","max_extra_fare":100,"max_extra_delay_minutes":null,"preferred_mode":"ANY","accessibility_required":false,"status":"AFFECTED","active_service_id":null,"assignment_reference_arrival":null},
+    {"passenger_id":"P002","origin":"Delhi","destination":"Jaipur","original_service_id":"ORIG2","original_arrival_time":"2026-12-18T11:50:00+05:30","available_from":"2026-12-18T09:00:00+05:30","max_extra_fare":0,"max_extra_delay_minutes":null,"preferred_mode":"ANY","accessibility_required":false,"status":"AFFECTED","active_service_id":null,"assignment_reference_arrival":null}
+  ],
+  "services": [
+    {"service_id":"ORIG1","kind":"ORIGINAL","transport_mode":"TRAIN","origin":"Delhi","destination":"Jaipur","departure_time":"2026-12-18T10:00:00+05:30","arrival_time":"2026-12-18T12:00:00+05:30","original_departure_time":"2026-12-18T10:00:00+05:30","original_arrival_time":"2026-12-18T12:00:00+05:30","recovery_seat_capacity":0,"additional_fare":0,"accessible":true,"status":"CANCELLED"},
+    {"service_id":"ORIG2","kind":"ORIGINAL","transport_mode":"TRAIN","origin":"Delhi","destination":"Jaipur","departure_time":"2026-12-18T10:00:00+05:30","arrival_time":"2026-12-18T11:50:00+05:30","original_departure_time":"2026-12-18T10:00:00+05:30","original_arrival_time":"2026-12-18T11:50:00+05:30","recovery_seat_capacity":0,"additional_fare":0,"accessible":true,"status":"CANCELLED"},
+    {"service_id":"A","kind":"RECOVERY","transport_mode":"TRAIN","origin":"Delhi","destination":"Jaipur","departure_time":"2026-12-18T10:30:00+05:30","arrival_time":"2026-12-18T12:30:00+05:30","original_departure_time":"2026-12-18T10:30:00+05:30","original_arrival_time":"2026-12-18T12:30:00+05:30","recovery_seat_capacity":1,"additional_fare":0,"accessible":true,"status":"SCHEDULED"},
+    {"service_id":"B","kind":"RECOVERY","transport_mode":"BUS","origin":"Delhi","destination":"Jaipur","departure_time":"2026-12-18T10:30:00+05:30","arrival_time":"2026-12-18T12:40:00+05:30","original_departure_time":"2026-12-18T10:30:00+05:30","original_arrival_time":"2026-12-18T12:40:00+05:30","recovery_seat_capacity":1,"additional_fare":100,"accessible":true,"status":"SCHEDULED"}
+  ],
+  "expected": {
+    "description":"Analytically computed test expectations, not measured runtime or actual service data.",
+    "waitlist_penalty":101,
+    "greedy":{"assignments":{"P001":"A","P002":null},"allocated_count":1,"waitlisted_count":1,"penalized_objective_cost":131},
+    "optimized":{"assignments":{"P001":"B","P002":"A"},"allocated_count":2,"waitlisted_count":0,"penalized_objective_cost":90}
+  }
+}
