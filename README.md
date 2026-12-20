@@ -104,4 +104,4 @@ The [benchmark results](artifacts/benchmark_results.json) record 19 reproducible
 
 ## Credits
 
-The project uses React, TypeScript, FastAPI, OR-Tools, Docker, Nginx, and AWS services. OpenAI Codex assisted with development, testing, deployment, and documentation.
+The project uses React, TypeScript, FastAPI, OR-Tools, Docker, Nginx, and AWS services.
